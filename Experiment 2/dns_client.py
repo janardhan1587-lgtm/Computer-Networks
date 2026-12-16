@@ -12,7 +12,7 @@ client_socket = socket.socket(
 
 try:
     # Connect to DNS server
-    client_socket.connect((HOST, PORT))
+    client_socket.connect((HOST, PORT))~
 
     # Accept domain name from user
     domain = input("Enter domain name: ").strip()
@@ -34,4 +34,3 @@ except OSError as error:
 finally:
     # Close connection
     client_socket.close()
-    
